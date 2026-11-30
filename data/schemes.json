@@ -1,0 +1,128 @@
+[
+  {
+    "name": "PM-KISAN",
+    "category": "Farmer support",
+    "summary": "Provides income support to eligible landholding farmer families in instalments, subject to current scheme rules and exclusions.",
+    "eligibility": "Eligible landholding farmer families; exclusions and land-record conditions apply. Verify current criteria on the official portal.",
+    "documents": "Aadhaar, land records, bank account details",
+    "keywords": [
+      "farmer",
+      "agriculture",
+      "farming",
+      "kisan",
+      "crop",
+      "land",
+      "cultivation"
+    ],
+    "url": "https://pmkisan.gov.in/",
+    "source_name": "PM-KISAN official portal"
+  },
+  {
+    "name": "Ayushman Bharat PM-JAY",
+    "category": "Healthcare",
+    "summary": "Provides eligible beneficiary families access to specified cashless hospitalisation services at empanelled hospitals under scheme rules.",
+    "eligibility": "Eligibility depends on the applicable beneficiary database and current government rules. Check official beneficiary services.",
+    "documents": "Beneficiary identification, documents requested by the empanelled hospital",
+    "keywords": [
+      "health",
+      "hospital",
+      "medical",
+      "treatment",
+      "healthcare",
+      "insurance",
+      "surgery"
+    ],
+    "url": "https://pmjay.gov.in/",
+    "source_name": "National Health Authority / PM-JAY"
+  },
+  {
+    "name": "National Scholarship Portal",
+    "category": "Education",
+    "summary": "A government platform to discover and apply for scholarships for which a student may meet the conditions.",
+    "eligibility": "Depends on the individual scholarship, course, institution, income and other criteria.",
+    "documents": "Academic records, income certificate, bank details, identity documents as applicable",
+    "keywords": [
+      "student",
+      "scholarship",
+      "education",
+      "college",
+      "school",
+      "study",
+      "fees",
+      "tuition"
+    ],
+    "url": "https://scholarships.gov.in/",
+    "source_name": "National Scholarship Portal"
+  },
+  {
+    "name": "PMAY-Gramin",
+    "category": "Housing",
+    "summary": "Supports eligible rural households for pucca housing assistance under programme rules and beneficiary selection processes.",
+    "eligibility": "Eligible rural households identified according to current programme criteria and official processes.",
+    "documents": "Identity documents, household details, documents requested by local authorities",
+    "keywords": [
+      "house",
+      "home",
+      "housing",
+      "rural",
+      "shelter",
+      "awas",
+      "roof"
+    ],
+    "url": "https://pmayg.nic.in/",
+    "source_name": "PMAY-Gramin official portal"
+  },
+  {
+    "name": "National Social Assistance Programme",
+    "category": "Social welfare",
+    "summary": "Provides social assistance through pension-related schemes for eligible categories of beneficiaries.",
+    "eligibility": "Depends on pension category, age, income and applicable central/state criteria.",
+    "documents": "Identity, age, income and bank account documents as applicable",
+    "keywords": [
+      "pension",
+      "old age",
+      "widow",
+      "disability",
+      "senior citizen",
+      "elderly"
+    ],
+    "url": "https://nsap.nic.in/",
+    "source_name": "NSAP official portal"
+  },
+  {
+    "name": "Pradhan Mantri Ujjwala Yojana",
+    "category": "Clean cooking",
+    "summary": "Facilitates LPG connections for eligible adult women from qualifying households, subject to current scheme rules.",
+    "eligibility": "Eligible adult women from qualifying households, subject to current conditions and verification.",
+    "documents": "Identity proof, address proof, household details, documents requested by LPG distributor",
+    "keywords": [
+      "gas",
+      "cylinder",
+      "ujjwala",
+      "women",
+      "cooking",
+      "lpg",
+      "fuel"
+    ],
+    "url": "https://www.pmuy.gov.in/",
+    "source_name": "PMUY official portal"
+  },
+  {
+    "name": "Pradhan Mantri Mudra Yojana",
+    "category": "Small business",
+    "summary": "Supports eligible micro and small business activities through loans offered by participating lending institutions.",
+    "eligibility": "Eligible non-corporate, non-farm micro and small enterprises, subject to lender assessment and loan rules.",
+    "documents": "Business details, identity proof, address proof, documents requested by lender",
+    "keywords": [
+      "business",
+      "loan",
+      "startup",
+      "shop",
+      "enterprise",
+      "self employment",
+      "small business"
+    ],
+    "url": "https://www.mudra.org.in/",
+    "source_name": "MUDRA official portal"
+  }
+]
